@@ -32,6 +32,11 @@ def _extract_text(content) -> str:
     return str(content)
 
 
+@app.get("/")
+def root():
+    return {"service": "Agentic Ops Copilot", "status": "ok", "docs": "/docs"}
+
+
 @app.get("/health")
 def health():
     return {"status": "ok"}
