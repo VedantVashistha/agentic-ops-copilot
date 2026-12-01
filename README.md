@@ -2,6 +2,9 @@
 
 An autonomous AI operations assistant built with **FastAPI**, **LangGraph**, **LangChain**, and **Google Gemini (`gemini-3.5-flash-lite`)**. It routes natural-language business questions across structured **SQLite** sales data and an unstructured **ChromaDB** policy vector store, logging every interaction and tool call for auditability.
 
+## Live Demo
+- **Interactive API Docs (Swagger UI):** [https://agentic-ops-copilot.onrender.com/docs](https://agentic-ops-copilot.onrender.com/docs)
+
 ## Architecture
 
 ```text
